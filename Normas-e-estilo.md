@@ -7,8 +7,23 @@ nomes e formatos que usamos na Central de Dados -- o projeto foi criado
 precisamente para lidar com a dispersão de formatos e estilos nos datasets que
 usamos regularmente.
 
-Nomes das data packages
------------------------
+# Formatos
+
+## CSV 
+
+Usamos sempre vírgulas como separador, e `"` como delimitador de texto.
+Sempre que possível evitamos o uso dos delimitadores em campos com números, datas
+ou outros valores que não sejam texto nem sejam passíveis de conter vírgulas.
+
+A codificação do ficheiro deve ser Unicode (UTF-8). É frequente encontrarmos ficheiros noutras codificações, como ISO-8859 ou CP-1252. É importante assegurar, normalmente nas opções de exportação, que os ficheiros CSV que criamos saem no formato UTF-8.
+
+# Outros formatos de dados
+
+....
+
+# Nomenclatura e grafia
+
+## Nomes das data packages
 
 Distinguimos entre nome -- o nome do ficheiro ou diretório
 da data package -- e o título -- o título para seres humanos.
@@ -30,9 +45,7 @@ Alguns exemplos:
   * `eleicoes-regionais_madeira`
 
 
-
-
-### Nomes das colunas
+## Nomes das colunas
 
 Os nomes das colunas devem ser formatados segundo estes princípios base:
 
@@ -67,10 +80,7 @@ dar imediatamente a noção de que valores podemos esperar.
   * Melhor: `data_fim` (apenas se não houver ambiguidades com outros campos)
 
 
-
-
-
-#### Abreviações
+## Abreviações
 
 Este é um assunto que talvez seja melhor debater mais densamente de acordo com
 os casos ambíguos que surgirem. Entretanto, vamos usando as seguintes
@@ -84,7 +94,7 @@ abreviações:
   * `abrev` para "Abreviado" ou "Abreviatura"
 
 
-#### Valores Numéricos
+## Valores Numéricos
 
 Sempre que pudermos usar valores numéricos, fazemo-lo. Assim, convertemos a
 numeração romana (I, II, III), usada por exemplo nas legislaturas, para
@@ -96,7 +106,7 @@ Da mesma forma, omitimos prefixos, sufixos e zeros à esquerda. Assim, `GC02`
 Quando um valor não está disponível, deixamos a célula em branco ou usamos o
 marcador "ND".
 
-#### Datas e horas
+## Datas e horas
 
 Nas datas aplicamos a norma ISO 8601, no formato `AAAA-MM-DD` (ex. `1974-04-25`).
 Esta é a norma que elimina qualquer possível ambiguidade no formato da data.
@@ -112,5 +122,6 @@ Para mais pormenores sobre a linda norma ISO 8601, a
 [XKCD](http://xkcd.com/1179) também.
 
 
-  * Acordo Ortográfico: O critério de qual acordo ortográfico aplicar é deixado
-    à discrição de cada pessoa que se encarregar de documentar uma data package.
+## Acordo Ortográfico
+
+O critério de qual norma ortográfica aplicar é deixado à discrição de cada pessoa que se encarregar de documentar uma data package.
