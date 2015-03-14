@@ -1,4 +1,12 @@
+# Introdução ao formato
 
+Cada data package tem os seguintes elementos:
+
+  * O diretório `data/`, que contém um ou mais ficheiros CSV
+  * O ficheiro `datapackage.json`, que descreve todos os meta-dados da data package em formato JSON
+  * O ficheiro `README.md`, em formato Markdown, com informação para seres
+    humanos sobre as fontes de informação, limitações do conteúdo e outros
+    pormenores relevantes.
 
 
 # Metadados
