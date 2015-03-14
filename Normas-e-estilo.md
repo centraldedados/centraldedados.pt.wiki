@@ -17,7 +17,7 @@ ou outros valores que não sejam texto nem sejam passíveis de conter vírgulas.
 
 A codificação do ficheiro deve ser Unicode (UTF-8). É frequente encontrarmos ficheiros noutras codificações, como ISO-8859 ou CP-1252. É importante assegurar, normalmente nas opções de exportação, que os ficheiros CSV que criamos saem no formato UTF-8.
 
-# Outros formatos de dados
+## Outros formatos de dados
 
 ....
 
