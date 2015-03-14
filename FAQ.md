@@ -17,6 +17,31 @@ em formatos abertos para publicação de datasets.
 
 ## Para que serve ter datasets?
 
+## Porque é importante o acesso aos dados em bruto?
+
+Um dataset em bruto é...
+
+Quanto maior o nível de granularidade, melhor: fornecer resultados eleitorais ao
+nível da freguesia permite utilizações bem mais amplas do que um dataset apenas
+com os resultados nacionais.
+
+## Mas já existe o dados.gov.pt e o Pordata, não é?
+
+O dados.gov.pt é um recurso fantástico ao qual recorremos frequentemente. A
+Central de Dados não procura ser uma alternativa, mas sim um complemento ao
+dados.gov.pt, contribuindo para um ecossistema de informação pública disponível
+livremente em formatos abertos.
+
+## Quem está por trás do projeto?
+
+A Central de Dados foi construída para lidar com alguns dos desafios que
+surgiram ao longo dos 5 anos de atividade do [Transparência Hackday Portugal](http://transparenciahackday.org). 
+
+A Ana Isabel Carvalho e o Ricardo Lafuente trataram do motor que alimenta a
+Central, bem como o logo e o design do site. A curadoria dos datasets é assegurada por ambos.
+
+A edição dos datasets 
+
 # Questões técnicas
 
 ## Em que formato estão disponíveis os dados?
@@ -29,58 +54,30 @@ Spreadsheets ou Microsoft Excel.
 Contamos num futuro próximo alargar as opções a outros formatos livres como JSON
 e OpenDocument.
 
-
-Porque é importante o acesso aos dados em bruto?
-------------------------------------------------
-
-Um dataset em bruto é...
-
-Quanto maior o nível de granularidade, melhor: fornecer resultados eleitorais ao
-nível da freguesia permite utilizações bem mais amplas do que um dataset apenas
-com os resultados nacionais.
-
-
-Mas já existe o dados.gov.pt e o Pordata, não é?
-------------------------------------------------
-
-O dados.gov.pt é um recurso fantástico ao qual recorremos frequentemente. A
-Central de Dados não procura ser uma alternativa, mas sim um complemento ao
-dados.gov.pt, contribuindo para um ecossistema de informação pública disponível
-livremente em formatos abertos.
-
-
-Quem está por trás do projeto?
-------------------------------
-
-A Central de Dados foi construída para lidar com alguns dos desafios que
-surgiram ao longo dos 5 anos de atividade do Transparência Hackday Portugal. 
-
-A Ana Isabel Carvalho e o Ricardo Lafuente trataram do motor que alimenta a
-Central, bem como o logo e o design do site. A curadoria dos datasets é assegurada por ambos.
-
-A edição dos datasets 
-
-Qual é o software que sustenta este site?
------------------------------------------
+## Qual é o software que sustenta este site?
 
 100% software livre e aberto!
 
-O motor deste site chama-se [Datacentral](https://github.com/centraldedados/datacentral) e foi desenvolvido especificamente para
-construir a Central de Dados. É um conjunto de scripts Python que operam sobre
-data packages alojadas em repositórios Git para construir um site estático, que
-pode ser colocado em qualquer webserver e atualizado com cron jobs simples.
+O motor deste site chama-se
+[Datacentral](https://github.com/centraldedados/datacentral) e foi desenvolvido
+especificamente para construir a Central de Dados. É um conjunto de scripts
+Python que operam sobre data packages alojadas em repositórios Git para
+construir um site HTML estático, que pode ser colocado em qualquer webserver e
+atualizado com cron jobs simples.
 
-O formato data package foi desenvolvido pela Open Knowledge Foundation e
-representa uma excelente solução para o desafio de publicar datasets em bruto. O
-sistema de controlo de versões Git é perfeito para permitir a difusão e
-colaboração no melhoramento de código e datasets.
+O formato data package foi desenvolvido pela [Open Knowledge](http://okfn.org)
+e representa uma excelente solução para o desafio de publicar datasets em
+bruto.  O sistema de controlo de versões Git é perfeito para permitir a difusão
+e colaboração no melhoramento de código e datasets.
 
-Todo o código Python, HTML e CSS foi escrito usando os editores Gedit e Vim em
-portáteis a correr Debian Linux. O servidor que aloja o site corre o webserver
-Apache. O logo e elementos gráficos foram desenhados em papel, Gimp e Inkscape.
+Todo o código Python, HTML e CSS foi escrito usando os editores
+[Gedit](https://wiki.gnome.org/Apps/Gedit) e [Vim](http://www.vim.org/) em
+portáteis a correr [Debian GNU/Linux](http://debian.org). O servidor que aloja o site corre o webserver
+Apache. O logo e elementos gráficos foram desenhados em papel,
+[Gimp](http://gimp.org) e [Inkscape](http://inkscape.org).
 
 O código-fonte deste site é software livre e está disponível segundo os termos
-copyleft da GNU General Public License.
+copyleft da [GNU General Public License](https://www.gnu.org/copyleft/gpl.html).
 
 
 Como posso contribuir?
@@ -90,8 +87,10 @@ Há muitas formas de ajudar a tornar a Central de Dados um recurso melhor!
 
 * Para quem gosta de usar Python para falar com os computadores, aceitamos todo
   o tipo de contributos no código do site! O software que faz mexer a Central é
-  o datacentral e o seu repositório vive no GitHub. Aceitamos pull requests e
-  quaisquer sugestões e bugs no issue tracker.
+  o datacentral e o seu
+  [repositório](http://github.com/centraldedados/centraldedados.pt) vive no
+  GitHub. Aceitamos pull requests e quaisquer sugestões e bugs no issue
+  tracker.
 
 * Para quem pode dar uma mão a limpar CSV's e corrigir metadados, as várias
   fontes de dados precisam de quem as mantenha! Temos vários datasets, alguns
@@ -106,7 +105,6 @@ Há muitas formas de ajudar a tornar a Central de Dados um recurso melhor!
   é possível fazer com dados.
 
 
-
 -----
 
 Notas para integrar no FAQ
@@ -116,9 +114,7 @@ Notas para integrar no FAQ
 - Many entities publish in manifold ways
 - how to publish consistently?
 
-- em PT precisamos de bulk data
 - data packaging - outro elemento na pipeline
-- OKFN
 
 - onde encaixa a geração? Descentralização?
 - replicação sem config
