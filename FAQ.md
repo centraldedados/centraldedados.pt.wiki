@@ -45,8 +45,8 @@ nível da freguesia permite utilizações bem mais amplas do que um dataset apen
 com os resultados nacionais.
 
 
-Mas já existe o dados.gov.pt, não é?
-------------------------------------
+Mas já existe o dados.gov.pt e o Pordata, não é?
+------------------------------------------------
 
 O dados.gov.pt é um recurso fantástico ao qual recorremos frequentemente. A
 Central de Dados não procura ser uma alternativa, mas sim um complemento ao
