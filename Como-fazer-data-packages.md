@@ -35,6 +35,7 @@ de Dados optámos por definir alguns
 pontos a incluir nos README de todas as data packages
 que publicamos.
 
+* **Introdução** -- descrição de uma ou duas frases sobre os conteúdos da data package. Pormenores de utilização são colocados na secção _Notas_.
 * **Fontes** -- uma listagem completa das fontes de informação usadas.
 * **Notas** -- detalhes que seja oportuno mencionar sobre o conteúdo e utilização dos dados.
 * **Obtenção** -- breve descrição técnica dos processos necessários para criar a data package: bibliotecas usadas, links para scrapers e outras referências técnicas.
