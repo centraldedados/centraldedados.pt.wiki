@@ -10,11 +10,42 @@ Cada data package tem os seguintes elementos:
 
 ## Data packages vs. Tabular Data Packages
 
-# Metadados
+# O que compõe uma data package?
+
+A melhor forma de começar é analisar uma data package existente, como a das [datas das eleições](https://github.com/centraldedados/eleicoes-datas).
+
+## Documentação
+
+# README.md
+
+Para além dos dados e metadados, que servem principalmente
+para ser entendidos e processados por computadores,
+existe a necessidade de acrescentar informação
+para as pessoas que acederão e utilizarão a data package.
+
+Para isso, inclui-se em cada data package um
+ficheiro `README.md`, escrito em formato MarkDown,
+com toda a informação relevante que importa transmitir
+a quem use estes dados.
+
+Não existe uma norma definida no standard das data
+packages sobre como estruturar o README. Na Central
+de Dados optámos por definir alguns
+pontos a incluir nos README de todas as data packages
+que publicamos.
+
+* **Fontes** -- uma listagem completa das fontes de informação usadas.
+* **Notas** -- detalhes que seja oportuno mencionar sobre o conteúdo e utilização dos dados.
+* **Obtenção** -- breve descrição técnica dos processos necessários para criar a data package: bibliotecas usadas, links para scrapers e outras referências técnicas.
+* **Limitações** -- lacunas, omissões e outros pormenores em falta que importe mencionar: se um dataset está limitado no tempo, ou se existem campos que não são fiáveis ou completos.
+* **Licença** -- a licença de utilização sob a qual o dataset é disponibilizado. Na Central de Dados, usamos as licenças CC-BY e CC-BY-SA. Basta a indicação da licença com o respetivo link.
+* **Edição** -- a lista de pessoas envolvidas na edição dos dados e da data package. Os nomes dos autores podem ser acompanhados do link para a sua página pessoal.
+
+## Metadados
 
 Toda a informação da data package é integrada no ficheiro `datapackage.json`. Este ficheiro pode ser automaticamente criado com o comando `dpm init`, mas deve ser cuidadosamente revisto para assegurar que não falta nada.
 
-## Campos
+### Campos para os metadados
 
 Segue-se uma explicação dos campos que importa preencher, juntamente com
 exemplos do que colocar em cada um.
