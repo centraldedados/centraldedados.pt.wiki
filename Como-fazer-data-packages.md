@@ -8,6 +8,7 @@ Cada data package tem os seguintes elementos:
     humanos sobre as fontes de informação, limitações do conteúdo e outros
     pormenores relevantes.
 
+## Data packages vs. Tabular Data Packages
 
 # Metadados
 
