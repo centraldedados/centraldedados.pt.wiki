@@ -1,5 +1,6 @@
-O que é?
---------
+# Sobre o projeto
+
+## O que é a Central de Dados?
 
 A Central de Dados é um portal independente onde são disponibilizados vários
 datasets em bruto relativos a informação pública de todo o género, desde
@@ -12,21 +13,15 @@ A Central de Dados é um esforço do [Transparência Hackday Portugal](http://tr
 em formatos abertos para publicação de datasets.
 
 
-O que é um dataset?
--------------------
+## O que é um dataset?
 
-(Para quem sabe, mais abaixo estão explicadas questões mais técnicas sobre a
-Central.)
+## Para que serve ter datasets?
 
+# Questões técnicas
 
-Para que serve ter datasets?
-----------------------------
+## Em que formato estão disponíveis os dados?
 
-
-Em que formato estão disponíveis os dados?
-------------------------------------------
-
-Os datasets que disponibilizamos são publicados em CSV, seguindo a norma Tabular
+Os datasets que disponibilizamos são publicados em CSV e JSON, seguindo a norma Tabular
 Data Package. Podem ser abertos em qualquer editor de texto, mas são melhor
 visualizados num editor de folhas de cálculo como o LibreOffice Calc, Google
 Spreadsheets ou Microsoft Excel.
