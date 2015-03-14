@@ -5,7 +5,7 @@ A Central de Dados é um portal independente onde são disponibilizados vários
 datasets em bruto relativos a informação pública de todo o género, desde
 a escala nacional até à local. Toda essa informação, que normalmente encontramos
 em sites e formatos diferentes, é colocada à disposição segundo os princípios de
-"open data": formatos abertos e acesso livre, gratuito e sem restrições.
+_open data_: formatos abertos e acesso livre, gratuito e sem restrições.
 
 A Central de Dados é um esforço do Transparência Hackday Portugal com o apoio da
 Journalism++, e deve a sua existência ao trabalho da Open Knowledge Foundation
