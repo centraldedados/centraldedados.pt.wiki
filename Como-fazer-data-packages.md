@@ -2,21 +2,22 @@
 
 Cada data package tem os seguintes elementos:
 
-  * O diretório `data/`, que contém um ou mais ficheiros CSV
-  * O ficheiro `datapackage.json`, que descreve todos os meta-dados da data package em formato JSON
-  * O ficheiro `README.md`, em formato Markdown, com informação para seres
-    humanos sobre as fontes de informação, limitações do conteúdo e outros
-    pormenores relevantes.
 
 ## Data packages vs. Tabular Data Packages
 
 # O que compõe uma data package?
 
-A melhor forma de começar é analisar uma data package existente, como a das [datas das eleições](https://github.com/centraldedados/eleicoes-datas).
+A melhor forma de começar é analisar uma data package existente, como a das [datas das eleições](https://github.com/centraldedados/eleicoes-datas). As partes fundamentais a reter são:
+
+  * O diretório `data/`, que contém um ou mais ficheiros CSV e/ou JSON
+  * O ficheiro `datapackage.json`, que descreve todos os metadados da data package em formato JSON
+  * O ficheiro `README.md`, em formato Markdown, com informação para seres
+    humanos sobre as fontes de informação, limitações do conteúdo e outros
+    pormenores relevantes.
 
 ## Documentação
 
-# README.md
+### README.md
 
 Para além dos dados e metadados, que servem principalmente
 para ser entendidos e processados por computadores,
