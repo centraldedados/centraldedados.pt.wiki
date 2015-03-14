@@ -7,8 +7,8 @@ a escala nacional até à local. Toda essa informação, que normalmente encontr
 em sites e formatos diferentes, é colocada à disposição segundo os princípios de
 _open data_: formatos abertos e acesso livre, gratuito e sem restrições.
 
-A Central de Dados é um esforço do Transparência Hackday Portugal com o apoio da
-Journalism++, e deve a sua existência ao trabalho da Open Knowledge Foundation
+A Central de Dados é um esforço do [Transparência Hackday Portugal](http://transparenciahackday.org) com o apoio da
+[Journalism++](http://jplusplus.org), e deve a sua existência ao trabalho da [Open Knowledge](http://okfn.org)
 em formatos abertos para publicação de datasets.
 
 
@@ -61,17 +61,16 @@ A Central de Dados foi construída para lidar com alguns dos desafios que
 surgiram ao longo dos 5 anos de atividade do Transparência Hackday Portugal. 
 
 A Ana Isabel Carvalho e o Ricardo Lafuente trataram do motor que alimenta a
-Central, bem como o logo e o design do site. 
+Central, bem como o logo e o design do site. A curadoria dos datasets é assegurada por ambos.
 
-Os datasets são mantidos por ambos e pela Sara Moreira.
-
+A edição dos datasets 
 
 Qual é o software que sustenta este site?
 -----------------------------------------
 
 100% software livre e aberto!
 
-O motor deste site chama-se Datacentral e foi desenvolvido especificamente para
+O motor deste site chama-se [Datacentral](https://github.com/centraldedados/datacentral) e foi desenvolvido especificamente para
 construir a Central de Dados. É um conjunto de scripts Python que operam sobre
 data packages alojadas em repositórios Git para construir um site estático, que
 pode ser colocado em qualquer webserver e atualizado com cron jobs simples.
