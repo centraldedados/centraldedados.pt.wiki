@@ -5,4 +5,5 @@ Esta é a wiki da [Central de Dados](http://centraldedados.pt), onde podem ser t
 * O [Glossário](Glossário) detalha a terminologia técnica utilizada ao longo desta documentação.
 * A secção sobre [Normas e estilo](Normas e estilo) expõe as diretivas que utilizamos para estruturar e documentar as data packages que publicamos.
 * A lista de [Datasets para converter](Datasets para converter) contém várias fontes de dados que seria fantástico ter em formato data package -- o desafio ideal para ninjas dos datasets que gostam de pôr as suas aptidões à prova (com o extra de avançar a agenda open data em Portugal!)
-* Para outras necessidades, formação ou apoio técnico mais aprofundado, é na página de [Suporte].
+* Para outras necessidades, formação ou apoio técnico mais aprofundado, é na página de [Suporte](Suporte).
+* Outras fontes e portais de dados estão listados em [Outros recursos](Outros recursos).
