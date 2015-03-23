@@ -1,6 +1,13 @@
 
-Economia e Finanças
--------------------
+Economia
+--------
+
+* [Insolvências](https://www.citius.mj.pt/Portal/consultas/ConsultasCire.aspx)
+* [Execuções de penhoras](https://www.citius.mj.pt/Portal/execucoes/ListaPublicaExecucoes.aspx)
+* [Sociedades com mais de 200 ações em tribunal](https://www.citius.mj.pt/Portal/consultas/Custas/Portaria200-2011.aspx)
+
+Finanças
+--------
 
 * [Instituições financeiras](https://www.bportugal.pt/en-US/Supervisao/Pages/Instituicoesautorizadas.aspx)
 * [Relatórios de contas das instituições financeiras](https://www.bportugal.pt/pt-PT/Supervisao/Paginas/Contasdasinstituicoes.aspx)
