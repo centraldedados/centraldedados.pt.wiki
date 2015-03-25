@@ -1,13 +1,20 @@
+# Datasets em CSV
 
-Economia
---------
+Estes apenas precisam de ser empacotados numa data package.
+
+* [https://github.com/marado/MEPsOnTwitter/blob/master/MEPs-on-Twitter.csv](Contas Twitter dos eurodeputados)
+
+# Dados que precisam de scraping
+
+Estas fontes precisam de algum trabalho para poderem ser convertidas em CSV.
+
+## Economia ##
 
 * [Insolvências](https://www.citius.mj.pt/Portal/consultas/ConsultasCire.aspx)
 * [Execuções de penhoras](https://www.citius.mj.pt/Portal/execucoes/ListaPublicaExecucoes.aspx)
 * [Sociedades com mais de 200 ações em tribunal](https://www.citius.mj.pt/Portal/consultas/Custas/Portaria200-2011.aspx)
 
-Finanças
---------
+## Finanças ##
 
 * [Instituições financeiras](https://www.bportugal.pt/en-US/Supervisao/Pages/Instituicoesautorizadas.aspx)
 * [Relatórios de contas das instituições financeiras](https://www.bportugal.pt/pt-PT/Supervisao/Paginas/Contasdasinstituicoes.aspx)
