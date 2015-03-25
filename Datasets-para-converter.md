@@ -2,7 +2,7 @@
 
 Estes apenas precisam de ser empacotados numa data package.
 
-* [https://github.com/marado/MEPsOnTwitter/blob/master/MEPs-on-Twitter.csv](Contas Twitter dos eurodeputados)
+* [Contas Twitter dos eurodeputados](https://github.com/marado/MEPsOnTwitter/blob/master/MEPs-on-Twitter.csv)
 
 # Dados que precisam de scraping
 
