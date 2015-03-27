@@ -1,3 +1,9 @@
-* D3.js
-* Importar com o R
-* Python com módulo datapackage
+## O que são data packages? ##
+
+## Exemplos ##
+
+### D3.js ###
+
+### Python ###
+
+### R ###
