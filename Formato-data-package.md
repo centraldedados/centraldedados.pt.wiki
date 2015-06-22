@@ -12,6 +12,10 @@ A melhor forma de começar é analisar uma data package existente, como a das [d
     humanos sobre as fontes de informação, limitações do conteúdo e outros
     pormenores relevantes.
 
+## Recursos ##
+
+* [Boas práticas de packaging](http://data.okfn.org/doc/publish-faq#data-package-folder-names-and-structure)
+
 ## Documentação ##
 
 ### README.md ###
