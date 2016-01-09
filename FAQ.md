@@ -2,11 +2,7 @@
 
 ## O que é a Central de Dados?
 
-A Central de Dados é um portal independente onde são disponibilizados vários
-datasets em bruto relativos a informação pública de todo o género, desde
-a escala nacional até à local. Toda essa informação, que normalmente encontramos
-em sites e formatos diferentes, é colocada à disposição segundo os princípios de
-_open data_: formatos abertos e acesso livre, gratuito e sem restrições.
+A Central de Dados é um portal independente onde são disponibilizados vários datasets em bruto relativos a informação pública de todo o tipo e com uma escala nacional e/ou local. Todos informação os dados são encontrados em diferentes sites, em quando estão em formatos diferentes são uniformizados e posteriormente colocados à disposição seguindo os princípios de_open data_: formatos abertos e de acesso livre, gratuito e sem restrições de reutilização e redistribuição.
 
 A Central de Dados é um esforço do [Transparência Hackday Portugal](http://transparenciahackday.org) com o apoio da
 [Journalism++](http://jplusplus.org), e deve a sua existência ao trabalho da [Open Knowledge](http://okfn.org)
@@ -17,12 +13,12 @@ em formatos abertos para publicação de datasets.
 
 ## Para que serve ter datasets?
 
-## Porque é importante o acesso aos dados em bruto?
+## Por que é importante ter acesso aos dados em bruto?
 
 Um dataset em bruto é...
 
-Quanto maior o nível de granularidade, melhor: fornecer resultados eleitorais ao
-nível da freguesia permite utilizações bem mais amplas do que um dataset apenas
+Quanto maior o nível de granularidade dos dados, melhor. Por exemplo: fornecer resultados eleitorais ao
+nível das freguesias permite utilizações bem mais amplas do que fornecer um dataset apenas
 com os resultados nacionais.
 
 ## Mas já existe o dados.gov.pt e o Pordata, não é?
@@ -38,7 +34,7 @@ A Central de Dados foi construída para lidar com alguns dos desafios que
 surgiram ao longo dos 5 anos de atividade do [Transparência Hackday Portugal](http://transparenciahackday.org). 
 
 A Ana Isabel Carvalho e o Ricardo Lafuente trataram do motor que alimenta a
-Central, bem como o logo e o design do site. A curadoria dos datasets é assegurada por ambos.
+Central, bem como do logo e do design do site. A curadoria dos datasets é assegurada por ambos.
 
 A edição dos datasets 
 
@@ -51,7 +47,7 @@ Data Package. Podem ser abertos em qualquer editor de texto, mas são melhor
 visualizados num editor de folhas de cálculo como o LibreOffice Calc, Google
 Spreadsheets ou Microsoft Excel.
 
-Contamos num futuro próximo alargar as opções a outros formatos livres como JSON
+Num futuro próximo vamos alargar as opções a outros formatos livres como JSON
 e OpenDocument.
 
 ## Qual é o software que sustenta este site?
@@ -66,8 +62,8 @@ construir um site HTML estático, que pode ser colocado em qualquer webserver e
 atualizado com cron jobs simples.
 
 O formato data package foi desenvolvido pela [Open Knowledge](http://okfn.org)
-e representa uma excelente solução para o desafio de publicar datasets em
-bruto.  O sistema de controlo de versões Git é perfeito para permitir a difusão
+e representa uma excelente solução para o desafio de publicação de datasets em
+bruto.  O sistema de controlo de versões Git é o ideal para permitir a difusão
 e colaboração no melhoramento de código e datasets.
 
 Todo o código Python, HTML e CSS foi escrito usando os editores
@@ -83,7 +79,7 @@ copyleft da [GNU General Public License](https://www.gnu.org/copyleft/gpl.html).
 Como posso contribuir?
 ----------------------
 
-Há muitas formas de ajudar a tornar a Central de Dados um recurso melhor!
+Há muitas formas de contribuir e ajudar a tornar a Central de Dados um recurso melhor!
 
 * Para quem gosta de usar Python para falar com os computadores, aceitamos todo
   o tipo de contributos no código do site! O software que faz mexer a Central é
