@@ -14,4 +14,19 @@ Portanto, se `sudo npm` devolver `sudo: npm: command not found`, correr primeiro
     dpm init
 
     dpm validate`
+
+
+### Problemas de instalação com Ubuntu
+#### Em Ubuntu 15.10
+
+A pré-instalação poderá causar conflitos com o NodeJS. Como tal, havendo problemas em correr os códigos `dpm init` e `dpm validate`, devolvendo erros tipo `/usr/bin/env: node: No such file or directory`, é necessário correr o seguinte código no terminal para ele fazer a associação aos ficheiros certos:
+
+`sudo ln -s /usr/bin/nodejs /usr/bin/node`
+(Ele poderá pedir a password se for o primeiro código que corre com `sudo`).
+
+Reporte qualquer problema que surja com esta validação.
+
+### dpm troubleshooting
+#### DataPackage.json is Invalid
+
     
