@@ -26,7 +26,6 @@ A pré-instalação poderá causar conflitos com o NodeJS. Como tal, havendo pro
 
 Reporte qualquer problema que surja com esta validação.
 
-### dpm troubleshooting
-#### DataPackage.json is Invalid
+### Troubleshooting
 
     
