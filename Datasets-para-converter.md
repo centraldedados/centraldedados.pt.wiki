@@ -1,5 +1,7 @@
 # Datasets em CSV
 
+Datasets que precisam de apenas ser convertidos em datapackages:
+
 # Dados que precisam de scraping
 
 Estas fontes precisam de algum trabalho para poderem ser convertidas em CSV.
