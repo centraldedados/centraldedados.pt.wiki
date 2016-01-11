@@ -6,7 +6,7 @@ Ficheiros CSV estão separados por vírgulas (**C**omma-**S**eparated **V**alues
 
 Acedendo ao menu "Ficheiro", a opção de exportar como .csv encontra-se dentro do sub-menu "Transferir como". A imagem abaixo especifica melhor o processo.
 
-![](http://imgur.com/cMqnCHc)
+[Imgur](http://i.imgur.com/cMqnCHc.png?1)
 
 ## Exportar como .CSV em Excel
 
