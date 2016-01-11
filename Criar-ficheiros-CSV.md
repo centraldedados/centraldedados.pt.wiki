@@ -30,6 +30,7 @@ Esta secção cobre a funcionalidade de muitos softwares de importar ficheiros .
 A funcionalidade é muito semelhante no Excel/Libre Math/Calc, portanto é uma questão de encontrar as opções com os nomes idênticos.
 
 ** Passo 1 **
+
 ![](http://i.imgur.com/0gplc5U.png?1)
 
 ** Passo 2 **
@@ -43,4 +44,4 @@ No R, para ler um ficheiro .CSV e criar uma dataframe do mesmo, o simples códig
 
 `dataframe <- read.csv("nomedocsv.csv", sep = ",")`
 
-Assim, o R irá ler o CSV as is, isto é, tal como ele é. Há outras opções de formatação do read.csv.
+Assim, o R irá ler o CSV as is, isto é, tal como ele é. Há outras opções de formatação do read.csv. **Atenção:** O programa irá procurar o ficheiro na diretória de trabalho. Se a directória estiver definido para os documentos e ficheiro estiver nos downloads, convém [ajustar a directória primeiro](https://stat.ethz.ch/R-manual/R-devel/library/base/html/getwd.html). 
