@@ -29,11 +29,11 @@ Esta secção cobre a funcionalidade de muitos softwares de importar ficheiros .
 
 A funcionalidade é muito semelhante no Excel/Libre Math/Calc, portanto é uma questão de encontrar as opções com os nomes idênticos.
 
-** Passo 1 **
+ **Passo 1**
 
 ![](http://i.imgur.com/0gplc5U.png?1)
 
-** Passo 2 **
+ **Passo 2**
 
 ![](http://i.imgur.com/0gplc5U.png?2)
 
