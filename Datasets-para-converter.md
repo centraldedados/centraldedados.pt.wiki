@@ -1,9 +1,5 @@
 # Datasets em CSV
 
-Estes apenas precisam de ser empacotados numa data package.
-
-* [Contas Twitter dos eurodeputados](https://github.com/marado/MEPsOnTwitter/blob/master/MEPs-on-Twitter.csv)
-
 # Dados que precisam de scraping
 
 Estas fontes precisam de algum trabalho para poderem ser convertidas em CSV.
